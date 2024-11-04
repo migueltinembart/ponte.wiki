@@ -16,11 +16,11 @@ The web-API consists of 2 parts as a whole. One part is the event-driven part wh
 
 ## Queue
 
-The queue is a generic queue which gets handled by the [[storage]] provider itself. As the storage provider can handle pub/sub via Redis, the architecture allows for a real stateless information distribution, meaning that the whole application can be distributed on to multiple containers if needed, while still being a monolithic application in itself.
+The queue is a generic queue which gets handled by the [[Storage]] provider itself. As the storage provider can handle pub/sub via Redis, the architecture allows for a real stateless information distribution, meaning that the whole application can be distributed on to multiple containers if needed, while still being a monolithic application in itself.
 
 ## Workers
 
-A Worker is basically a separate thread inside the application for handling asynchronous tasks from the queue. The worker will handle units of work by itself, whilst communication with its respective APIs to do its job, while also posting its own status to the storage solution. The worker and the storage provider are coupled by the [[storage#Implementation]] together, whilst the storage solution should be able to be decoupled when need arises.
+A Worker is basically a separate thread inside the application for handling asynchronous tasks from the queue. The worker will handle units of work by itself, whilst communication with its respective APIs to do its job, while also posting its own status to the storage solution. The worker and the storage provider are coupled by the [[Storage#Implementation]] together, whilst the storage solution should be able to be decoupled when need arises.
 
 ## Deployment Plattform
 
