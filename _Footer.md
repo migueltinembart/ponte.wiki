@@ -1,0 +1,1 @@
+This is a sample footer for testing purposes
