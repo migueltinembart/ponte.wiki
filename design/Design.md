@@ -1,4 +1,4 @@
-# Storage Design
+# Storage
 
 The following considerations have been made for implementing the storage backend of the application. 
 
