@@ -1,3 +1,3 @@
-![pics of dogs](/architecture/Architecture_overview.md)
+[[https://github.com/migueltinembart/ponte/wiki/architecture/Architecture_overview.svg|alt=architecture]]
 
 
